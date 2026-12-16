@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="100%" role="img" aria-label="Verified Engineering Impact Bento Grid">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="accentGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Card 1: Experience -->
+  <g transform="translate(4, 8)">
+    <rect x="0" y="0" width="282" height="204" rx="16" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.4"/>
+    <rect x="0" y="0" width="282" height="3" rx="1.5" fill="url(#accentCyan)"/>
+    <text x="22" y="34" class="mono" font-size="11" fill="#22D3EE" letter-spacing="1.4">01 // TENURE &amp; DOMAIN</text>
+    <text x="22" y="88" class="sans" font-size="42" font-weight="800" fill="#F8FAFC">3+ YRS</text>
+    <text x="22" y="122" class="sans" font-size="14" font-weight="600" fill="#CBD5E1">Production SaaS &amp; GenAI</text>
+    <text x="22" y="148" class="mono" font-size="11.5" fill="#64748B">Openwave Computing (Current)</text>
+    <text x="22" y="168" class="mono" font-size="11.5" fill="#64748B">CrescoWorks LLP (2023–2025)</text>
+    <rect x="22" y="182" width="118" height="4" rx="2" fill="#22D3EE" fill-opacity="0.35"/>
+    <rect x="22" y="182" width="92" height="4" rx="2" fill="#22D3EE"/>
+  </g>
+
+  <!-- Card 2: CSS Architecture Impact -->
+  <g transform="translate(306, 8)">
+    <rect x="0" y="0" width="282" height="204" rx="16" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.4"/>
+    <rect x="0" y="0" width="282" height="3" rx="1.5" fill="url(#accentGreen)"/>
+    <text x="22" y="34" class="mono" font-size="11" fill="#34D399" letter-spacing="1.4">02 // CEO-RECOGNIZED IMPACT</text>
+    <text x="22" y="88" class="sans" font-size="42" font-weight="800" fill="#34D399">-60%</text>
+    <text x="142" y="84" class="mono" font-size="13" font-weight="700" fill="#E2E8F0">27s FASTER</text>
+    <text x="142" y="100" class="mono" font-size="10.5" fill="#64748B">BUILD TIME</text>
+    <text x="22" y="122" class="sans" font-size="14" font-weight="600" fill="#CBD5E1">Global SCSS Modernization</text>
+    <text x="22" y="148" class="mono" font-size="11.5" fill="#64748B">8,600 → 3,400 stylesheet lines</text>
+    <text x="22" y="168" class="mono" font-size="11.5" fill="#64748B">CSS Custom Properties refactor</text>
+    <rect x="22" y="182" width="118" height="4" rx="2" fill="#34D399" fill-opacity="0.3"/>
+    <rect x="22" y="182" width="102" height="4" rx="2" fill="#34D399"/>
+  </g>
+
+  <!-- Card 3: Runtime & UI Scale -->
+  <g transform="translate(608, 8)">
+    <rect x="0" y="0" width="282" height="204" rx="16" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.4"/>
+    <rect x="0" y="0" width="282" height="3" rx="1.5" fill="url(#accentCyan)"/>
+    <text x="22" y="34" class="mono" font-size="11" fill="#818CF8" letter-spacing="1.4">03 // UI SYSTEMS SCALE</text>
+    <text x="22" y="88" class="sans" font-size="42" font-weight="800" fill="#818CF8">+20%</text>
+    <text x="150" y="84" class="mono" font-size="13" font-weight="700" fill="#E2E8F0">25+ SCREENS</text>
+    <text x="150" y="100" class="mono" font-size="10.5" fill="#64748B">LAZY LOADED</text>
+    <text x="22" y="122" class="sans" font-size="14" font-weight="600" fill="#CBD5E1">Runtime Performance Boost</text>
+    <text x="22" y="148" class="mono" font-size="11.5" fill="#64748B">16 Table + 9 Tile components</text>
+    <text x="22" y="168" class="mono" font-size="11.5" fill="#64748B">+10% Career Portal organic SEO</text>
+    <rect x="22" y="182" width="118" height="4" rx="2" fill="#818CF8" fill-opacity="0.3"/>
+    <rect x="22" y="182" width="96" height="4" rx="2" fill="#818CF8"/>
+  </g>
+
+  <!-- Card 4: Academic & Verified Credentials -->
+  <g transform="translate(910, 8)">
+    <rect x="0" y="0" width="286" height="204" rx="16" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.4"/>
+    <rect x="0" y="0" width="286" height="3" rx="1.5" fill="url(#accentGreen)"/>
+    <text x="22" y="34" class="mono" font-size="11" fill="#38BDF8" letter-spacing="1.4">04 // MATH &amp; CREDENTIALS</text>
+    <text x="22" y="88" class="sans" font-size="40" font-weight="800" fill="#F8FAFC">8.0</text>
+    <text x="95" y="84" class="mono" font-size="13" font-weight="700" fill="#38BDF8">/ 10 CGPA</text>
+    <text x="95" y="100" class="mono" font-size="10.5" fill="#64748B">M.SC. MATHEMATICS</text>
+    <text x="22" y="122" class="sans" font-size="14" font-weight="600" fill="#CBD5E1">5 HackerRank Verified</text>
+    <text x="22" y="148" class="mono" font-size="11.5" fill="#64748B">JS (Int.) · Angular · React</text>
+    <text x="22" y="168" class="mono" font-size="11.5" fill="#64748B">Problem Solving · Chikkanna GAC</text>
+    <rect x="22" y="182" width="118" height="4" rx="2" fill="#38BDF8" fill-opacity="0.3"/>
+    <rect x="22" y="182" width="108" height="4" rx="2" fill="#38BDF8"/>
+  </g>
+</svg>

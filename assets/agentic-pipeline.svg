@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" height="100%" role="img" aria-label="Full-Stack and Agentic AI Architecture Blueprint">
+  <defs>
+    <linearGradient id="bgArch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="100%" stop-color="#0C1428"/>
+    </linearGradient>
+    <pattern id="gridArch" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <filter id="glowDot" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="276" rx="18" fill="url(#bgArch)" stroke="#1E293B" stroke-width="1.4"/>
+  <rect x="2" y="2" width="1196" height="276" rx="18" fill="url(#gridArch)"/>
+
+  <!-- Header -->
+  <text x="32" y="34" class="mono" font-size="11.5" font-weight="700" fill="#22D3EE" letter-spacing="1.6">SYSTEM ARCHITECTURE // END-TO-END PRODUCTION STACK</text>
+  <text x="1168" y="34" text-anchor="end" class="mono" font-size="11" fill="#64748B">SSE STREAMING · RBAC · MULTI-TENANT</text>
+
+  <!-- Animated Connector Lines -->
+  <line x1="274" y1="152" x2="322" y2="152" stroke="#22D3EE" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="5 5"/>
+  <line x1="564" y1="152" x2="612" y2="152" stroke="#818CF8" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="5 5"/>
+  <line x1="854" y1="152" x2="902" y2="122" stroke="#34D399" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="5 5"/>
+  <line x1="854" y1="152" x2="902" y2="196" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="5 5"/>
+
+  <!-- Moving Data Packets (SMIL works cleanly in SVG img tags) -->
+  <circle r="4" fill="#22D3EE" filter="url(#glowDot)">
+    <animateMotion dur="1.8s" repeatCount="indefinite" path="M 274 152 L 322 152"/>
+  </circle>
+  <circle r="4" fill="#818CF8" filter="url(#glowDot)">
+    <animateMotion dur="1.8s" begin="0.4s" repeatCount="indefinite" path="M 564 152 L 612 152"/>
+  </circle>
+  <circle r="4" fill="#34D399" filter="url(#glowDot)">
+    <animateMotion dur="2s" begin="0.8s" repeatCount="indefinite" path="M 854 152 L 902 122"/>
+  </circle>
+  <circle r="4" fill="#38BDF8" filter="url(#glowDot)">
+    <animateMotion dur="2s" begin="1.1s" repeatCount="indefinite" path="M 854 152 L 902 196"/>
+  </circle>
+
+  <!-- Node 1: Frontend -->
+  <g transform="translate(32, 62)">
+    <rect x="0" y="0" width="242" height="186" rx="14" fill="#0F172A" fill-opacity="0.95" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.3"/>
+    <rect x="14" y="14" width="84" height="22" rx="6" fill="#22D3EE" fill-opacity="0.14"/>
+    <text x="56" y="29" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#22D3EE">01 CLIENT</text>
+    <text x="16" y="64" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">Angular 17 + TS</text>
+    <text x="16" y="92" class="mono" font-size="11.5" fill="#94A3B8">• Signals &amp; RxJS Streams</text>
+    <text x="16" y="114" class="mono" font-size="11.5" fill="#94A3B8">• RBAC Route Guards</text>
+    <text x="16" y="136" class="mono" font-size="11.5" fill="#94A3B8">• AI Form Schema UI</text>
+    <text x="16" y="158" class="mono" font-size="11.5" fill="#94A3B8">• Three.js / SCSS Arch</text>
+  </g>
+
+  <!-- Node 2: Backend -->
+  <g transform="translate(322, 62)">
+    <rect x="0" y="0" width="242" height="186" rx="14" fill="#0F172A" fill-opacity="0.95" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.3"/>
+    <rect x="14" y="14" width="94" height="22" rx="6" fill="#38BDF8" fill-opacity="0.14"/>
+    <text x="61" y="29" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38BDF8">02 API CORE</text>
+    <text x="16" y="64" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">Python / FastAPI</text>
+    <text x="16" y="92" class="mono" font-size="11.5" fill="#94A3B8">• Layered Service Design</text>
+    <text x="16" y="114" class="mono" font-size="11.5" fill="#94A3B8">• OAuth + JWT + RBAC</text>
+    <text x="16" y="136" class="mono" font-size="11.5" fill="#94A3B8">• WhatsApp Business Hooks</text>
+    <text x="16" y="158" class="mono" font-size="11.5" fill="#94A3B8">• S3 · Stripe · Razorpay</text>
+  </g>
+
+  <!-- Node 3: Agentic Router -->
+  <g transform="translate(612, 62)">
+    <rect x="0" y="0" width="242" height="186" rx="14" fill="#0F172A" fill-opacity="0.95" stroke="#818CF8" stroke-opacity="0.65" stroke-width="1.4"/>
+    <rect x="14" y="14" width="112" height="22" rx="6" fill="#818CF8" fill-opacity="0.18"/>
+    <text x="70" y="29" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#A5B4FC">03 AGENTIC AI</text>
+    <text x="16" y="64" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">LangGraph Brain</text>
+    <text x="16" y="92" class="mono" font-size="11.5" fill="#94A3B8">• Stateful Agent Routing</text>
+    <text x="16" y="114" class="mono" font-size="11.5" fill="#94A3B8">• OpenAI · Gemini · Groq</text>
+    <text x="16" y="136" class="mono" font-size="11.5" fill="#94A3B8">• Structured Lead Scoring</text>
+    <text x="16" y="158" class="mono" font-size="11.5" fill="#94A3B8">• LangSmith Trace Eval</text>
+  </g>
+
+  <!-- Node 4A: Vector Memory -->
+  <g transform="translate(902, 62)">
+    <rect x="0" y="0" width="266" height="84" rx="12" fill="#0F172A" fill-opacity="0.95" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.3"/>
+    <text x="16" y="26" class="mono" font-size="10.5" font-weight="700" fill="#34D399">04A VECTOR MEMORY // RAG</text>
+    <text x="16" y="49" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">PostgreSQL + pgvector</text>
+    <text x="16" y="69" class="mono" font-size="11" fill="#94A3B8">Chunking · Embeddings · SHA-256</text>
+  </g>
+
+  <!-- Node 4B: MCP Tools -->
+  <g transform="translate(902, 164)">
+    <rect x="0" y="0" width="266" height="84" rx="12" fill="#0F172A" fill-opacity="0.95" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.3"/>
+    <text x="16" y="26" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8">04B LIVE TOOLS // MCP</text>
+    <text x="16" y="49" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">Model Context Protocol</text>
+    <text x="16" y="69" class="mono" font-size="11" fill="#94A3B8">FastMCP · MultiServerMCPClient</text>
+  </g>
+</svg>
