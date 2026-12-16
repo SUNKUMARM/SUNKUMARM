@@ -7,14 +7,38 @@
   <img src="./assets/hero-hud.svg" alt="Sunkumar Mayilvel — Full-Stack & Generative AI Software Engineer" width="100%" />
 </a>
 
-<br/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                     02 // LIVE TELEMETRY TYPING BAR                    -->
+<!--                    08 // TECH CONSTELLATION MATRIX                     -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
-<a href="https://github.com/SUNKUMARM?tab=repositories">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=17&duration=3200&pause=1200&color=22D3EE&center=true&vCenter=true&multiline=false&width=920&height=42&lines=%3E_+architecting_multi_tenant_ai_saas(%22Angular+17%22%2C+%22FastAPI%22)%3B;%3E_+orchestrating_agents(%22LangGraph%22%2C+%22pgvector+RAG%22%2C+%22MCP%22)%3B;%3E_+shipping_measurable_impact(%22-60%25+SCSS%22%2C+%2227s+faster+builds%22%2C+%22%2B20%25+runtime%22)%3B" alt="Live Telemetry" />
+### `04 // TECH CONSTELLATION` — Core Stack & AI Ecosystem
+
+<div align="center">
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,react,threejs,tailwind,sass,bootstrap,py,fastapi,postgres,aws,docker,git,github&theme=dark&perline=8" alt="Core Engineering Stack" />
 </a>
+
+<br/><br/>
+
+<p>
+  <img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=flat-square&logo=langchain&logoColor=34D399" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LANGGRAPH-0F172A?style=flat-square&logo=langchain&logoColor=818CF8" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/MODEL_CONTEXT_PROTOCOL-0F172A?style=flat-square&logo=anthropic&logoColor=22D3EE" alt="MCP" />
+  <img src="https://img.shields.io/badge/OPENAI_%26_GEMINI-0F172A?style=flat-square&logo=openai&logoColor=38BDF8" alt="OpenAI and Gemini" />
+  <img src="https://img.shields.io/badge/PGVECTOR_RAG-0F172A?style=flat-square&logo=postgresql&logoColor=22D3EE" alt="pgvector RAG" />
+  <img src="https://img.shields.io/badge/RXJS_%26_SIGNALS-0F172A?style=flat-square&logo=reactivex&logoColor=F472B6" alt="RxJS" />
+  <img src="https://img.shields.io/badge/SQLALCHEMY_%26_PYTEST-0F172A?style=flat-square&logo=python&logoColor=FACC15" alt="SQLAlchemy and Pytest" />
+  <img src="https://img.shields.io/badge/WEBHOOKS_%26_OAUTH-0F172A?style=flat-square&logo=whatsapp&logoColor=34D399" alt="Webhooks and OAuth" />
+</p>
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/section-divider.svg" alt="" width="100%" />
+</div>
 
 <br/>
 
@@ -208,39 +232,6 @@
 
 <br/>
 
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                    08 // TECH CONSTELLATION MATRIX                     -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-### `04 // TECH CONSTELLATION` — Core Stack & AI Ecosystem
-
-<div align="center">
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,react,threejs,tailwind,sass,bootstrap,py,fastapi,postgres,aws,docker,git,github&theme=dark&perline=8" alt="Core Engineering Stack" />
-</a>
-
-<br/><br/>
-
-<p>
-  <img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=flat-square&logo=langchain&logoColor=34D399" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LANGGRAPH-0F172A?style=flat-square&logo=langchain&logoColor=818CF8" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/MODEL_CONTEXT_PROTOCOL-0F172A?style=flat-square&logo=anthropic&logoColor=22D3EE" alt="MCP" />
-  <img src="https://img.shields.io/badge/OPENAI_%26_GEMINI-0F172A?style=flat-square&logo=openai&logoColor=38BDF8" alt="OpenAI and Gemini" />
-  <img src="https://img.shields.io/badge/PGVECTOR_RAG-0F172A?style=flat-square&logo=postgresql&logoColor=22D3EE" alt="pgvector RAG" />
-  <img src="https://img.shields.io/badge/RXJS_%26_SIGNALS-0F172A?style=flat-square&logo=reactivex&logoColor=F472B6" alt="RxJS" />
-  <img src="https://img.shields.io/badge/SQLALCHEMY_%26_PYTEST-0F172A?style=flat-square&logo=python&logoColor=FACC15" alt="SQLAlchemy and Pytest" />
-  <img src="https://img.shields.io/badge/WEBHOOKS_%26_OAUTH-0F172A?style=flat-square&logo=whatsapp&logoColor=34D399" alt="Webhooks and OAuth" />
-</p>
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/section-divider.svg" alt="" width="100%" />
-</div>
-
-<br/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                      09 // LIVE GITHUB TELEMETRY                       -->
