@@ -1,22 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="100%" height="100%" role="presentation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" role="presentation">
   <defs>
-    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0F172A" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#22D3EE" stop-opacity="0.6"/>
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.9"/>
-      <stop offset="75%" stop-color="#34D399" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    <linearGradient id="dLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#34D399" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </linearGradient>
-    <filter id="pGlow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
-  <line x1="20" y1="14" x2="1180" y2="14" stroke="url(#divLine)" stroke-width="1.5"/>
-  <polygon points="600,7 607,14 600,21 593,14" fill="#0B1120" stroke="#22D3EE" stroke-width="1.5" filter="url(#pGlow)"/>
-  <circle cx="574" cy="14" r="2" fill="#818CF8"/>
-  <circle cx="626" cy="14" r="2" fill="#34D399"/>
+  <rect x="20" y="11.2" width="1160" height="1.6" rx="0.8" fill="url(#dLine)"/>
+  <circle cx="600" cy="12" r="4.5" fill="#0A1120" stroke="#22D3EE" stroke-width="1.6"/>
+  <circle cx="600" cy="12" r="1.8" fill="#34D399">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
 </svg>

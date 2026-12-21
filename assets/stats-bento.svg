@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" role="img" aria-label="Career impact highlights: 3+ years experience, +20% faster runtime, -60% SCSS reduction, RAG and MCP production systems">
+  
+  <g transform="translate(0, 8)">
+    <rect width="282" height="160" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="18" y="0" width="246" height="2.8" rx="1.4" fill="#22D3EE" opacity="0.9"/>
+    <circle cx="254" cy="34" r="24" fill="#0B2436" opacity="0.65"/>
+    <circle cx="254" cy="34" r="4.5" fill="#22D3EE"/>
+    <text x="22" y="34" fill="#22D3EE" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">01 · EXPERIENCE</text>
+    <text x="22" y="88" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">3+ Years</text>
+    <text x="22" y="118" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600">Production SaaS &amp; Web Apps</text>
+    <text x="22" y="139" fill="#94A3B8" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Angular · Python · FastAPI</text>
+  </g>
+  <g transform="translate(306, 8)">
+    <rect width="282" height="160" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="18" y="0" width="246" height="2.8" rx="1.4" fill="#34D399" opacity="0.9"/>
+    <circle cx="254" cy="34" r="24" fill="#07221B" opacity="0.65"/>
+    <circle cx="254" cy="34" r="4.5" fill="#34D399"/>
+    <text x="22" y="34" fill="#34D399" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">02 · RUNTIME PERF</text>
+    <text x="22" y="88" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">+20%</text>
+    <text x="22" y="118" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600">Faster Angular Rendering</text>
+    <text x="22" y="139" fill="#94A3B8" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Lazy Loading &amp; Reactive Forms</text>
+  </g>
+  <g transform="translate(612, 8)">
+    <rect width="282" height="160" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="18" y="0" width="246" height="2.8" rx="1.4" fill="#818CF8" opacity="0.9"/>
+    <circle cx="254" cy="34" r="24" fill="#161936" opacity="0.65"/>
+    <circle cx="254" cy="34" r="4.5" fill="#818CF8"/>
+    <text x="22" y="34" fill="#818CF8" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">03 · CODE QUALITY</text>
+    <text x="22" y="88" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">−60%</text>
+    <text x="22" y="118" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600">SCSS Footprint Reduced</text>
+    <text x="22" y="139" fill="#94A3B8" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">8,600 → 3,400 clean lines</text>
+  </g>
+  <g transform="translate(918, 8)">
+    <rect width="282" height="160" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="18" y="0" width="246" height="2.8" rx="1.4" fill="#F59E0B" opacity="0.9"/>
+    <circle cx="254" cy="34" r="24" fill="#261A09" opacity="0.65"/>
+    <circle cx="254" cy="34" r="4.5" fill="#F59E0B"/>
+    <text x="22" y="34" fill="#F59E0B" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">04 · GEN-AI STACK</text>
+    <text x="22" y="88" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">RAG + MCP</text>
+    <text x="22" y="118" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600">Grounded Agent Workflows</text>
+    <text x="22" y="139" fill="#94A3B8" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">LangGraph · pgvector · LangSmith</text>
+  </g>
+</svg>
