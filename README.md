@@ -2,7 +2,7 @@
 
 <!-- HERO BANNER -->
 <a href="https://sunkumar-m.netlify.app/" target="_blank">
-  <img src="./assets/hero-hud.svg" alt="Sunkumar Mayilvel — Full-Stack & Generative AI Software Engineer" width="100%" />
+  <img src="./assets/hero-hud.svg" alt="Sunkumar M — Full-Stack & Generative AI Software Engineer" width="100%" />
 </a>
 
 <br/>
@@ -10,9 +10,9 @@
 <!-- ACTION DOCK -->
 <p>
   <a href="https://sunkumar-m.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO_2.0-LIVE-0F172A?style=for-the-badge&logo=vercel&logoColor=22D3EE&labelColor=06080F" alt="Portfolio 2.0" />
+    <img src="https://img.shields.io/badge/PORTFOLIO_2.0-LIVE-0F172A?style=for-the-badge&logo=netlify&logoColor=22D3EE&labelColor=06080F" alt="Portfolio 2.0" />
   </a>
-  <a href="https://www.linkedin.com/in/sunkumar-mayilvel-41298b286" target="_blank">
+  <a href="https://www.linkedin.com/in/sunkumar-m-41298b286" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=06080F" alt="LinkedIn" />
   </a>
   <a href="mailto:sunkumar.mayilvel@gmail.com">
@@ -26,8 +26,9 @@
 
 <br/>
 
-**Full-Stack & Generative AI Engineer** building multi-tenant SaaS platforms, stateful **LangGraph** agents, and **RAG + MCP** systems with Angular, Python, FastAPI, and PostgreSQL.  
-📍 Chennai, India &nbsp;·&nbsp; 💼 Openwave Computing Services &nbsp;·&nbsp; 🎯 Focus: Production AI SaaS & Agentic Workflows
+**Software Engineer (3+ yrs) — Angular · Python (FastAPI) · Generative AI**  
+Building multi-tenant SaaS platforms, stateful **LangGraph** agents, and **RAG + MCP** systems with PostgreSQL/`pgvector`.  
+📍 Chennai, Tamil Nadu, India  ·  💼 Openwave Computing Services  ·  🎯 Production AI SaaS & Agentic Workflows
 
 </div>
 
@@ -49,45 +50,45 @@
   <tr>
     <td width="50%" valign="top">
       <sub><code>PRODUCTION SAAS</code> · <code>OPENWAVE</code></sub>
-      <h4>⚡ AI FSM &amp; CRM Multi-Tenant SaaS</h4>
-      <p>Enterprise Field Service Management &amp; CRM platform built with <b>Angular 17</b> and layered <b>Python/FastAPI</b> APIs.</p>
+      <h4>⚡ AI FSM & CRM Multi-Tenant SaaS</h4>
+      <p>End-to-end Field Service Management & CRM platform built with <b>Angular 17</b> and layered <b>Python/FastAPI</b> APIs (routers, services, data-access).</p>
       <ul>
-        <li>Full-app <b>RAG AI Chatbot</b> using OpenAI, LangChain &amp; <code>pgvector</code></li>
-        <li><b>WhatsApp Business</b> webhooks, AI lead scoring &amp; sales assistant</li>
-        <li>Plain-English <b>AI Dynamic Form Generator</b> &amp; multi-tenant RBAC</li>
-        <li>S3 storage, OAuth, Google Maps, Razorpay &amp; Stripe billing</li>
+        <li>Full-app <b>RAG AI Chatbot</b> (work orders, technician status) using OpenAI, LangChain & <code>pgvector</code></li>
+        <li><b>WhatsApp Business</b> webhooks, <b>AI lead scoring</b> (proposal suggestions from won/lost deals) & <b>AI sales assistant</b></li>
+        <li>Plain-English <b>AI Dynamic Form Generator</b>, <b>subscription-based UI loading</b> & granular tenant RBAC</li>
+        <li>Secure <b>Amazon S3</b> uploads, OAuth, Google Maps, Razorpay & Stripe billing</li>
       </ul>
-      <p><code>Angular 17</code> <code>FastAPI</code> <code>pgvector</code> <code>LangChain</code></p>
+      <p><code>Angular 17</code> <code>FastAPI</code> <code>pgvector</code> <code>LangChain</code> <code>RBAC</code></p>
     </td>
     <td width="50%" valign="top">
       <sub><code>GENAI FLAGSHIP</code> · <code>OPEN SOURCE</code></sub>
       <h4>🧠 Agentic AI Knowledge Assistant</h4>
       <p>Stateful <b>LangGraph</b> agent unifying internal <code>pgvector</code> semantic search with live <b>Model Context Protocol (MCP)</b> tools.</p>
       <ul>
-        <li>Conditional routing: internal RAG vs. real-time <code>FastMCP</code> tools</li>
-        <li>SHA-256 deduplicated chunking &amp; OpenAI embedding ingestion</li>
-        <li>SSE streaming FastAPI backend, Rich CLI &amp; Angular 17 chat UI</li>
-        <li>Execution tracing &amp; observability via <b>LangSmith</b></li>
+        <li>Conditional routing: internal document RAG vs. real-time <code>FastMCP</code> client-server tools</li>
+        <li>SHA-256 deduplicated chunking & OpenAI embedding ingestion pipeline</li>
+        <li>Grounded responses via OpenAI APIs, SSE streaming FastAPI backend, Rich CLI & Angular 17 UI</li>
+        <li>Agent run tracing, debugging & observability via <b>LangSmith</b></li>
       </ul>
-      <p><code>LangGraph</code> <code>MCP</code> <code>PostgreSQL</code> · <a href="https://github.com/SUNKUMARM/base-mcp"><b>View Repo →</b></a></p>
+      <p><code>LangGraph</code> <code>MCP</code> <code>LangSmith</code> <code>PostgreSQL</code> · <a href="https://github.com/SUNKUMARM/base-mcp"><b>View Repo →</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <sub><code>ENTERPRISE SUITE</code> · <code>CRESCOWORKS</code></sub>
       <h4>🏢 Multi-Product Recruitment Ecosystem</h4>
-      <p>Core modules across ATS, Job Portal, Employee Referral Portal &amp; Career Portal.</p>
+      <p>Core modules across ATS (Angular 15), Common Job Portal, Employee Referral Portal & Career Portal (Angular 13).</p>
       <ul>
-        <li><b>-60% SCSS</b> (8,600 → 3,400 lines) &amp; <b>27s faster builds</b> (CEO-recognized)</li>
-        <li><b>+20% runtime speed</b> via 16 table &amp; 9 tile lazy-loaded components</li>
-        <li>OTP/password auth, multi-step Reactive Forms &amp; +10% Career SEO</li>
+        <li><b>-60% SCSS</b> (8,600 → 3,400 lines) & <b>27s faster builds</b> (CEO-recognized)</li>
+        <li><b>+20% runtime speed</b> via lazy loading (16 table & 9 tile components) & Reactive Forms</li>
+        <li>OTP/password auth, Python/FastAPI REST APIs & +10% Career Portal SEO</li>
       </ul>
-      <p><code>Angular 13–15</code> <code>RxJS</code> <code>FastAPI</code> <code>SCSS</code></p>
+      <p><code>Angular 13–15</code> <code>RxJS</code> <code>Angular Material</code> <code>FastAPI</code> <code>SCSS</code></p>
     </td>
     <td width="50%" valign="top">
-      <sub><code>FULL-STACK &amp; WEBGL</code> · <code>OPEN SOURCE</code></sub>
-      <h4>🛰️ 3D Portfolio &amp; Engineering Labs</h4>
-      <p>Interactive Three.js interfaces, full-stack Python/Angular apps, and frontend clones.</p>
+      <sub><code>FULL-STACK & WEBGL</code> · <code>OPEN SOURCE</code></sub>
+      <h4>🛰️ 3D Portfolio & Engineering Labs</h4>
+      <p>Interactive Three.js interfaces, full-stack Python/Angular apps, and frontend builds.</p>
       <ul>
         <li><a href="https://github.com/SUNKUMARM/my-profile"><b>my-profile</b></a> — Three.js WebGL + TypeScript + IBM Plex Mono HUD</li>
         <li><a href="https://github.com/SUNKUMARM/Notes-py"><b>Notes-py</b></a> — FastAPI + PostgreSQL + SQLAlchemy + JWT + Angular</li>
@@ -100,33 +101,34 @@
 
 ---
 
-### `03 //` Core Tech Stack
+### `03 //` Technical Stack
 
 | Layer | Technologies |
 | :--- | :--- |
-| **AI & Agents** | LangChain, LangGraph, Model Context Protocol (MCP), OpenAI, Gemini, `pgvector` RAG, LangSmith |
-| **Frontend** | Angular 17, TypeScript, JavaScript, RxJS & Signals, React, Three.js, Tailwind CSS, Sass, Bootstrap |
-| **Backend & Data** | Python, FastAPI, PostgreSQL, SQLAlchemy, Pytest, Webhooks & OAuth |
-| **Cloud & Tools** | AWS (S3), Docker, Git, GitHub, Razorpay & Stripe APIs |
+| **Generative AI & Agents** | LangChain, LangGraph, LangSmith, Model Context Protocol (MCP), OpenAI APIs, Gemini, Groq, Tool/Function Calling, Structured Outputs, Prompt Engineering, Agentic Workflows |
+| **RAG & Vector Search** | `pgvector`, ChromaDB, Embeddings, Chunking Strategies, Semantic & Similarity Search, Conversational AI |
+| **Frontend** | Angular (13–17), Angular Signals, NgRx, RxJS, Reactive Forms, TypeScript, JavaScript, Angular Material, SCSS, Bootstrap, Tailwind CSS, React, Three.js |
+| **Backend & Database** | Python, FastAPI, Pydantic, Async Programming, SQLAlchemy ORM, PostgreSQL, SQL, Pytest, REST APIs, Webhooks, OAuth, RBAC |
+| **Cloud, Dev & Practices** | Amazon S3, Docker, Git, GitHub, Postman, Cursor, GitHub Copilot, Claude, Codex · Agile, Code Review, Unit Testing, Performance Optimization |
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,react,threejs,tailwind,sass,py,fastapi,postgres,aws,docker,git,github&theme=dark&perline=14" alt="Tech Icons" />
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,react,threejs,tailwind,sass,bootstrap,py,fastapi,postgres,aws,docker,git,github&theme=dark&perline=15" alt="Tech Icons" />
 </div>
 
 ---
 
-### `04 //` Career Timeline & Credentials
+### `04 //` Career Timeline, Education & Credentials
 
 <details>
-<summary><b>Click to expand experience, education &amp; 5 verified HackerRank certifications</b></summary>
+<summary><b>Click to expand experience, education & 5 verified HackerRank certifications</b></summary>
 <br/>
 
 #### Experience & Education
-| Period | Role / Degree | Organization | Key Focus |
-| :--- | :--- | :--- | :--- |
-| **Nov 2025 – Present** | Software Engineer | Openwave Computing Services Pvt Ltd. | AI-Powered FSM & CRM Multi-Tenant SaaS |
-| **Nov 2023 – Nov 2025** | Software Engineer | CrescoWorks LLP | ATS, Job Portal, Referral Portal & Career Portal |
-| **2019 – 2021** | M.Sc. Mathematics (`8.0 CGPA`) | Chikkanna Government Arts College | Mathematics & Problem Solving |
+| Period | Role / Degree | Organization | Location | Key Focus |
+| :--- | :--- | :--- | :--- | :--- |
+| **Nov 2025 – Present** | Software Engineer | Openwave Computing Services Pvt Ltd | Chennai, TN | AI-Powered FSM & CRM Multi-Tenant SaaS |
+| **Nov 2023 – Nov 2025** | Software Engineer | CrescoWorks LLP | Coimbatore, TN | ATS, Job Portal, Referral Portal & Career Portal |
+| **2019 – 2021** | M.Sc. Mathematics (`8.0 CGPA`) | Chikkanna Government Arts College | Tirupur, TN | Mathematics & Problem Solving |
 
 #### Verified Certifications
 | Credential | Issuer | Credential ID | Verify |
